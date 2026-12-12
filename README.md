@@ -1,6 +1,6 @@
 <div align="center">
 
-# Trinetra 2.0
+# Trinetra
 
 **Voice-First AI Assistive Companion for Visually Impaired Individuals**
 
