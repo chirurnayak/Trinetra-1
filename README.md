@@ -591,14 +591,6 @@ AI-generated descriptions, object detection and navigation information may conta
 
 ---
 
-# 📄 License
-
-A license has not yet been specified for this repository.
-
-Before making the project open source, choose an appropriate license and add a `LICENSE` file.
-
----
-
 <div align="center">
 
 ### 👁️ TRINETRA
